@@ -6,3 +6,4 @@
 * Fix LÖVE restarting when a bluetooth keyboard is connected/disconnected.
 * Added libcurl binaries, for use with `luajit-request` (FFI).
 * Added luasec, but you have to use your own https.lua file.
+* Added support for `x86` systems
